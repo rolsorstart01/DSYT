@@ -28,6 +28,12 @@ Edit `app_config.json` to modify:
 - volatility and market cadence
 - sectors and base prices
 
-## Admin credentials
+## Admin account
 - username: `admin`
-- password: `admin123`
+- password: set `ADMIN_PASSWORD` in `.env` before the first start (12+ characters).
+  If it is not set, a random password is generated and printed once in the server log.
+
+## Security before going live
+- Copy `.env.example` to `.env` and set `SECRET_KEY` and `ADMIN_PASSWORD`.
+- Keep `FLASK_DEBUG=0` and serve over HTTPS (session cookies are HTTPS-only by default).
+- Run behind a production server such as gunicorn, not `python run.py`.

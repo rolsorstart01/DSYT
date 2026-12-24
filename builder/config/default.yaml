@@ -27,4 +27,4 @@ rules:
   allow_short_selling: false
 admin:
   username: admin
-  password: admin123
+  password: ""  # set ADMIN_PASSWORD in the environment instead

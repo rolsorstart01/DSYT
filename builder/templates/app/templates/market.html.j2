@@ -11,8 +11,9 @@
         <td>{{ stock.symbol }}</td><td>{{ stock.sector }}</td><td>{{ stock.current_price }}</td>
         <td>
           <form method="post" class="d-flex gap-1">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
             <input type="hidden" name="stock_id" value="{{ stock.id }}">
-            <input type="number" min="1" name="quantity" value="1" class="form-control form-control-sm">
+            <input type="number" min="1" max="1000000" step="1" name="quantity" value="1" class="form-control form-control-sm">
             <button name="side" value="BUY" class="btn btn-success btn-sm">Buy</button>
             <button name="side" value="SELL" class="btn btn-danger btn-sm">Sell</button>
           </form>
