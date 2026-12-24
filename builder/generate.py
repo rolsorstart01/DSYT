@@ -26,6 +26,9 @@ TEMPLATE_FILES = [
     "app/templates/portfolio.html.j2",
     "app/templates/admin.html.j2",
     "app/templates/auth.html.j2",
+    "app/templates/account.html.j2",
+    "app/templates/privacy.html.j2",
+    "app/templates/terms.html.j2",
     "app/static/styles.css.j2",
     "tests/test_generation_smoke.py.j2",
 ]
