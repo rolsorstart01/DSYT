@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 *.db
 .venv/
+instance/
+
+# Environment files hold secrets. Only .env.example is tracked.
+.env
+.env.*
+!.env.example
