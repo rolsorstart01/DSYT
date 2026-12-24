@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="alert alert-warning">Draft for review — not legal advice. Last updated: 24 Dec 2026.</div>
+<h2>Privacy Policy</h2>
+<p>[Operator name] runs {{ config.project_name }} and is the data fiduciary (controller) for it under India's Digital Personal Data Protection Act, 2023 (and, where they apply, the GDPR and CCPA/CPRA).</p>
+<h5>1. What we collect</h5>
+<ul>
+  <li>Your username and a hashed password (we never store the password itself).</li>
+  <li>Your virtual cash balance, holdings and trade history.</li>
+  <li>Basic server logs (such as IP address) for security.</li>
+</ul>
+<p>We don't ask for your real name, email, phone or any payment details.</p>
+<h5>2. Why</h5>
+<p>To run the simulation, show your portfolio, and rank players on the leaderboard. Your <strong>username and net worth are visible to every signed-in player</strong> on the leaderboard.</p>
+<h5>3. Who else processes it</h5>
+<ul>
+  <li>[Hosting provider] — runs the server and database.</li>
+  <li>jsDelivr (CDN) — serves the Bootstrap and Chart.js files, so it sees your IP address when pages load.</li>
+</ul>
+<p>We don't sell your data or use it for advertising.</p>
+<h5>4. Cookies</h5>
+<p>We use one strictly necessary session cookie to keep you signed in and protect forms. There are no analytics or advertising cookies, so there is no cookie banner.</p>
+<h5>5. How long we keep it</h5>
+<p>Until you delete your account, or until the simulation is reset at the end of [term / event].</p>
+<h5>6. Your rights</h5>
+<p>You can download all your data and permanently delete your account from the <a href="/account">Account</a> page. You can also ask us to correct your data, withdraw consent, or complain to the Data Protection Board of India. Contact [Contact email]; we reply within 30 days.</p>
+<h5>7. Children</h5>
+<p>Under the DPDP Act, players under 18 need verifiable consent from a parent or guardian before using this site. [Describe how consent is collected, e.g. through the school.] If we learn that a child's data was collected without that consent, we delete it.</p>
+<h5>8. Grievance officer</h5>
+<p>[Grievance officer name], [Contact email].</p>
+{% endblock %}
